@@ -1,4 +1,4 @@
-.markdown-workbench { margin-top:22px; min-width:0; }
+.markdown-workbench { --writing-font:'LXGW WenKai','Segoe UI','Microsoft YaHei',sans-serif; margin-top:22px; min-width:0; }
 .markdown-preferences { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:13px 0; }
 .markdown-font-controls,.markdown-modes { display:flex; flex-wrap:wrap; gap:8px; }
 .markdown-font-controls label { display:flex; align-items:center; gap:8px; font-size:13px; color:#627281; }
@@ -9,8 +9,8 @@
 .markdown-tool-group { display:flex; flex-wrap:wrap; align-items:center; gap:5px; }
 .markdown-tool-label { font-size:11px; color:#81909b; padding:0 5px; }
 .markdown-editor { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; align-items:stretch; }
-.admin-root .markdown-editor>textarea { min-height:600px; height:100%; font:var(--editor-font-size)/1.9 Consolas,'Microsoft YaHei',monospace; padding:20px; resize:vertical; tab-size:4; }
-.markdown-editor .markdown-editor-preview-body { margin:0; padding:20px; border:1px solid #e2e8ec; border-radius:8px; font:var(--preview-font-size)/1.6 'LXGW WenKai','Segoe UI','Microsoft YaHei',sans-serif; color:#1f1f1f; min-width:0; max-height:900px; overflow:auto; background:#fff; }
+.admin-root .markdown-editor>textarea { min-height:600px; height:100%; font:var(--editor-font-size)/1.6 var(--writing-font); color:#1f1f1f; padding:20px; resize:vertical; tab-size:4; }
+.markdown-editor .markdown-editor-preview-body { margin:0; padding:20px; border:1px solid #e2e8ec; border-radius:8px; font:var(--preview-font-size)/1.6 var(--writing-font); color:#1f1f1f; min-width:0; max-height:900px; overflow:auto; background:#fff; }
 .admin-root .markdown-editor-preview-body p { font-size:inherit; line-height:inherit; color:inherit; margin:1em 0; }
 .admin-root .markdown-editor-preview-body h1 { font-size:2em; line-height:1.4; margin:1.2em 0 .6em; }
 .admin-root .markdown-editor-preview-body h2 { font-size:1.778em; line-height:1.2; margin:1em 0 .75em; }
