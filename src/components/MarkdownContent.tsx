@@ -1,9 +1,11 @@
 import { memo } from 'react'
 import ReactMarkdown, { defaultUrlTransform, type Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import { remarkArticleAnchors } from '../lib/article-outline'
 import './MarkdownContent.css'
+import '../styles/reading-font.css'
 
-const plugins = [remarkGfm]
+const plugins = [remarkGfm, remarkArticleAnchors]
 const components: Components = {
     a: ({ node: _node, href, children, ...props }) => <a {...props} href={href} onClick={event => {
       // HashRouter 使用 # 保存页面路由；文内锚点直接滚动，避免脚注点击后离开文章。

@@ -1,0 +1,13 @@
+{
+  "package": "lxgw-wenkai-webfont",
+  "version": "1.7.0",
+  "source": "https://www.npmjs.com/package/lxgw-wenkai-webfont/v/1.7.0",
+  "fontSource": "https://github.com/lxgw/LxgwWenKai",
+  "fontLicense": "OFL-1.1",
+  "cssLicense": "MIT",
+  "weights": [
+    400,
+    700
+  ],
+  "note": "按 unicode-range 分片加载；仅复制正常与粗体字重，随站点发布，不依赖外部字体 CDN。"
+}
